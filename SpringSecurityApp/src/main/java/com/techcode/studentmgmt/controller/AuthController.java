@@ -25,7 +25,6 @@ public class AuthController {
         log.info("Student login: {}", request.getUsernameOrEmail());
         return ResponseEntity.ok(authService.loginStudent(request));
     }
-
     @PostMapping("/admin/login")
     public ResponseEntity<?> adminLogin(@RequestBody LoginRequest request) {
         log.info("Admin login: {}", request.getUsernameOrEmail());
